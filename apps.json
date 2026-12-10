@@ -2,8 +2,7 @@
   "note": "قائمة البرامج. كل برنامج عنصر: name, description, version, download.",
   "apps": [
     {
-      "name": "المكتبة الإسلامية نور القرآن",
-      "download": "https://drive.usercontent.google.com/download?id=1Y2L0LtfiFibb8CUNFuyrUavoqKOO9lNP&export=download&confirm=t"
+      "name": "المكتبة الإسلامية نور القرآن"
     }
   ]
 }
