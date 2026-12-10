@@ -2,7 +2,8 @@
   "note": "قائمة البرامج. كل برنامج عنصر: name, description, version, download.",
   "apps": [
     {
-      "name": "المكتبة الإسلامية نور القرآن"
+      "name": "المكتبة الإسلامية نور القرآن",
+      "download": "noor-quran.apk"
     }
   ]
 }

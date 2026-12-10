@@ -61,6 +61,7 @@
         var link = document.createElement("a");
         link.className = "btn btn-primary";
         link.href = app.download;
+        link.setAttribute("download", "");
         link.textContent = "تحميل";
         card.appendChild(link);
       }
