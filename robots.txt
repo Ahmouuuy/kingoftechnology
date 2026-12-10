@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmouuuy.github.io/kingoftechnology/sitemap.xml
