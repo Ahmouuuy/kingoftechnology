@@ -350,3 +350,23 @@ section { padding: 3.4rem 0; }
   html { scroll-behavior: auto; }
   .btn:hover { transform: none; }
 }
+
+/* وصف التطبيقات */
+.site-nav { flex-wrap: wrap; column-gap: 1rem; row-gap: .25rem; }
+.site-nav a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--gold); }
+.app-descriptions { min-height: 55vh; background: radial-gradient(ellipse at 80% 0, rgba(245, 196, 81, .08), transparent 60%); }
+.app-descriptions section { padding-block: clamp(2rem, 5vw, 4rem); }
+.app-descriptions h1 { margin: 0 0 .5rem; font-size: clamp(1.75rem, 5vw, 2.75rem); line-height: 1.4; font-weight: 900; }
+.description-list { display: grid; gap: .85rem; max-width: 44rem; }
+.description-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.description-card[open], .description-card:hover { border-color: var(--gold-deep); }
+.description-card summary {
+  cursor: pointer;
+  padding: .9rem 1.1rem;
+  font-weight: 800;
+  font-size: 1.08rem;
+  overflow-wrap: anywhere;
+}
+.description-card summary::marker { color: var(--gold); }
+.description-body { border-top: 1px solid var(--line); padding: .7rem 1.1rem 1rem; color: var(--muted); }
+.description-body p { margin: 0; }
