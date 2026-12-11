@@ -1,4 +1,4 @@
-// كينج التكنولوجيا — تشغيل الموقع: قراءة قائمة البرامج + تكبير الخط
+// كينج التكنولوجيا — تشغيل الموقع: تكبير الخط وتحديث سنة الحقوق
 (function () {
   "use strict";
 
@@ -26,51 +26,5 @@
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  // قائمة البرامج: تُقرأ من apps.json. فاضية = الحالة الفاضية بتظهر.
-  var grid = document.getElementById("app-grid");
-  var empty = document.getElementById("empty-state");
-  if (!grid) return;
-
-  function render(apps) {
-    grid.innerHTML = "";
-    if (!apps || !apps.length) {
-      if (empty) empty.hidden = false;
-      return;
-    }
-    if (empty) empty.hidden = true;
-    apps.forEach(function (app) {
-      var card = document.createElement("article");
-      card.className = "app-card";
-
-      var title = document.createElement("h3");
-      title.textContent = app.name || "برنامج";
-      card.appendChild(title);
-
-      if (app.version) {
-        var meta = document.createElement("p");
-        meta.className = "app-meta";
-        meta.textContent = "الإصدار " + app.version;
-        card.appendChild(meta);
-      }
-      if (app.description) {
-        var desc = document.createElement("p");
-        desc.textContent = app.description;
-        card.appendChild(desc);
-      }
-      if (app.download) {
-        var link = document.createElement("a");
-        link.className = "btn btn-primary";
-        link.href = app.download;
-        link.setAttribute("download", "");
-        link.textContent = "تحميل";
-        card.appendChild(link);
-      }
-      grid.appendChild(card);
-    });
-  }
-
-  fetch("apps.json", { cache: "no-cache" })
-    .then(function (r) { return r.ok ? r.json() : { apps: [] }; })
-    .then(function (data) { render(data && data.apps ? data.apps : []); })
-    .catch(function () { render([]); });
+  // قائمة البرامج مكتوبة داخل index.html نفسه (مش بتُبنى بالسكربت)
 })();
