@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية | كينج التكنولوجيا لأحمد حسن</title>
+<meta name="description" content="سياسة الخصوصية لموقع كينج التكنولوجيا لأحمد حسن ولتطبيق مساحة العمل: إيه اللي بيتخزن، وفين، ومين بيشوفه.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0E17">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="كينج التكنولوجيا لأحمد حسن - الصفحة الرئيسية">
+      <img class="brand-logo" src="king-avatar.png" width="48" height="48" alt="شعار قناة كينج التكنولوجيا لأحمد حسن">
+      <span class="brand-text"><strong>كينج التكنولوجيا</strong><small>لأحمد حسن</small></span>
+    </a>
+    <nav class="site-nav" aria-label="التنقل الرئيسي">
+      <a href="./#apps">البرامج</a>
+      <a href="app-descriptions.html">وصف التطبيقات</a>
+      <a href="privacy.html" aria-current="page">سياسة الخصوصية</a>
+    </nav>
+    <div class="font-tools" role="group" aria-label="تكبير وتصغير الخط">
+      <button type="button" class="font-btn" data-font="dec" aria-label="تصغير الخط">أ−</button>
+      <button type="button" class="font-btn" data-font="inc" aria-label="تكبير الخط">أ+</button>
+    </div>
+  </div>
+</header>
+<main id="main" class="app-descriptions" tabindex="-1">
+  <section class="wrap" aria-labelledby="privacy-title">
+    <div class="section-head">
+      <h1 id="privacy-title">سياسة الخصوصية</h1>
+      <p class="section-note">آخر تحديث: 14 ديسمبر 2026.</p>
+    </div>
+
+    <div class="description-list">
+      <details class="description-card" open>
+        <summary>الموقع نفسه</summary>
+        <div class="description-body">
+          <p>الموقع ده صفحة ثابتة بتتعرض من GitHub Pages. مفيش فيه تسجيل دخول، ولا نماذج بتجمع بيانات، ولا إعلانات، ولا أدوات تحليل زيارات. السيرفر اللي بيقدم الصفحات هو سيرفر GitHub، وبيانات الزيارة عنده بتخضع لسياسة GitHub نفسها.</p>
+        </div>
+      </details>
+
+      <details class="description-card" open>
+        <summary>تطبيق «مساحة العمل»</summary>
+        <div class="description-body">
+          <p>تطبيق مساحة العمل تطبيق أندرويد لإدارة مساحة العمل اللي بيديرها جوجل بلاي على تليفون صاحبه، عن طريق Android Management API. التطبيق مش بيبني مساحة عمل بنفسه، ومش بيمسك إدارة الجهاز.</p>
+          <p><strong>إيه اللي بيتخزن على التليفون:</strong> بعد ما صاحب التليفون يسجل دخول بحساب جوجل بتاعه، التطبيق بياخد رمز وصول (access token) من جوجل، وبيحفظه مشفّر بمفتاح AES-GCM جوه Android Keystore. المفتاح ده بيتولد جوه الجهاز ومالوش نسخة برة، فلو حد خد ملف التخزين لوحده مش هيقدر يقرأ الرمز. مفيش أي بيانات تانية بتتخزن: مفيش سجل استخدام، ولا ملفات، ولا جهات اتصال.</p>
+          <p><strong>إيه اللي بيتبعت ولفين:</strong> التطبيق بيتصل بس بـ Google Android Management API، وده عشان يقرأ سياسة مساحة العمل ويغيّرها. مفيش سيرفر خاص بينا في النص، ومفيش أي بيانات بتتبعت لأي مكان تاني.</p>
+          <p><strong>إيه اللي مش بيحصل:</strong> مفيش إعلانات، ولا تتبّع، ولا تحليلات، ولا مشاركة أو بيع بيانات لأي طرف تالت.</p>
+          <p><strong>الصلاحية المطلوبة:</strong> صلاحية واحدة بس، هي إدارة الأجهزة والتطبيقات لصاحب الحساب (androidmanagement)، وبتتطلب من شاشة جوجل نفسها وقت تسجيل الدخول.</p>
+          <p><strong>إزاي تشيلها:</strong> فيه زرار «تسجيل الخروج» جوه التطبيق بيلغي الصلاحية من حساب جوجل وبيمسح الرمز من التليفون. وكمان تقدر تشيلها من حساب جوجل نفسه: الأمان ← التطبيقات والخدمات اللي ليها وصول لحسابك. إلغاء تثبيت التطبيق بيمسح الرمز المحفوظ معاه.</p>
+        </div>
+      </details>
+
+      <details class="description-card" open>
+        <summary>باقي تطبيقاتنا</summary>
+        <div class="description-body">
+          <p>كل تطبيق من تطبيقاتنا بيشتغل على التليفون نفسه، ومش بيبعت بيانات لسيرفراتنا. لو تطبيق معيّن بيحتاج إنترنت لحاجة زي الاستماع للتلاوات، ده مكتوب في وصفه في صفحة «وصف التطبيقات».</p>
+        </div>
+      </details>
+
+      <details class="description-card" open>
+        <summary>التواصل</summary>
+        <div class="description-body">
+          <p>لأي سؤال عن الخصوصية أو عن أي تطبيق، تواصل معانا من قناة كينج التكنولوجيا على يوتيوب: <a href="https://www.youtube.com/@King_Technology_EG">@King_Technology_EG</a>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img class="footer-logo" src="icon-192.png" width="36" height="36" alt="" aria-hidden="true">
+      <span>كينج التكنولوجيا لأحمد حسن</span>
+    </div>
+    <p class="footer-note">© <span id="year">2026</span> كينج التكنولوجيا لأحمد حسن. كل الحقوق محفوظة.</p>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
