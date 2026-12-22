@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 10,
- "versionName": "0.10",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.10.apk",
- "size": 296130,
- "sha256": "e464ce5e9eb5d2d1cc37ef560d0a514ea90eaeb09d5ae05b15af1f184c1df7d7",
- "notes": "قراءة الإشعارات وشريط الإشعارات، وأزرار الصوت بقت للسرعة"
+ "versionCode": 11,
+ "versionName": "0.11",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.11.apk",
+ "size": 300450,
+ "sha256": "c4305ec0d696e694d6cb3fccf08dee884e1c2aac3517f52443bca9e385d89e85",
+ "notes": "مُعرّف المنتجات، لوحة الاختصارات، وقائمة الأدوات"
 }
