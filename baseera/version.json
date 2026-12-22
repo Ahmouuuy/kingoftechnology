@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 15,
- "versionName": "0.15",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.15.apk",
+ "versionCode": 16,
+ "versionName": "0.16",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.16.apk",
  "size": 7108934,
- "sha256": "d08b5351a9a3cf84927adf92b8f5a820e75789184bbde2ade428d7713343f4b0",
- "notes": "لما تفتح الشيشة بيقرا الإشعارات اللي فيها، واحد ورا التاني، وبيقف لما تقفلها. وفيه خيار في الإعدادات لو مش عايزها"
+ "sha256": "bf543692c7b884498d206db018cb70bda5f2bfda79b00a60d4c00bfe16381ca2",
+ "notes": "ماسح الصفحات: صوّر صفحة كاملة ويقراها لك على أجزاء، وتقول كمّل أو من الأول"
 }
