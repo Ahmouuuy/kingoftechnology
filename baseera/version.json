@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 14,
- "versionName": "0.14",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.14.apk",
+ "versionCode": 15,
+ "versionName": "0.15",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.15.apk",
  "size": 7108934,
- "sha256": "85487f50eb3f33fd75839f34465819870aed26f4b4053c3c0631d81c5ecc778e",
- "notes": "زرار الصوت بقى للصوت: بيقولك المستوى بعد ما تظبطه. السرعة اتنقلت لإيماءة بصباعين وبرضه في صندوق الأدوات"
+ "sha256": "d08b5351a9a3cf84927adf92b8f5a820e75789184bbde2ade428d7713343f4b0",
+ "notes": "لما تفتح الشيشة بيقرا الإشعارات اللي فيها، واحد ورا التاني، وبيقف لما تقفلها. وفيه خيار في الإعدادات لو مش عايزها"
 }
