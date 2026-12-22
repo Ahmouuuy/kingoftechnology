@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 17,
- "versionName": "0.17",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.17.apk",
- "size": 7108934,
- "sha256": "ceb1e797aec337f35ca42d53e75fcbda9f3bf43e27fb1a33908f0c02defe9191",
- "notes": "مُترجم اللافتات: صوّر اللافتة، يقراها ويبعتها لتطبيق ترجمة على الجهاز"
+ "versionCode": 18,
+ "versionName": "0.18",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.18.apk",
+ "size": 7113030,
+ "sha256": "1e59232123666b8fb731e119fbd2f651dc9c2741f891d76a1230355a3f67df90",
+ "notes": "خصوصية: لما تفتح الشيشة يقولك مين اللي بعت وكام إشعار، مش النص. والنص الكامل لوحده لما تشغّل خيار اقرا نص الإشعار كامل"
 }
