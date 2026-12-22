@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 13,
- "versionName": "0.13",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.13.apk",
- "size": 7104838,
- "sha256": "cef84c97126a88b87d20843515f8df206173c64d29d25ed7d51b643cb5f3993b",
- "notes": "قارئ اللحظة: صوّر ورقة أو لافتة ويقراها بصوت عالي، من غير نت. قارئ نصوص عربي شغال على الجهاز"
+ "versionCode": 14,
+ "versionName": "0.14",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.14.apk",
+ "size": 7108934,
+ "sha256": "85487f50eb3f33fd75839f34465819870aed26f4b4053c3c0631d81c5ecc778e",
+ "notes": "زرار الصوت بقى للصوت: بيقولك المستوى بعد ما تظبطه. السرعة اتنقلت لإيماءة بصباعين وبرضه في صندوق الأدوات"
 }
