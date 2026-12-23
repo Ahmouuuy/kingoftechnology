@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 21,
- "versionName": "0.21",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.21.apk",
- "size": 7117126,
- "sha256": "2352132c0e94a90efad9b1dd4a1478268564aecf626e736c844a1256b61588cf",
- "notes": "بصيرة ٠.٢١: تنقّل بين الروابط والأزرار وخانات الكتابة، و«فين أنا»، وستارة الشاشة، واهتزاز خفيف"
+ "versionCode": 22,
+ "versionName": "0.22",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.22.apk",
+ "size": 7125318,
+ "sha256": "6bb52d96cbc3e9a46dc0c5ea3e0f770ebb4007d438d70bde97703fb299da8d5d",
+ "notes": "الإيماءات بقت زي الشيشو: الشمال واليمين بين العناصر، وجديد «دوّر على كلمة»، وخطوات تشغيل بتتقال"
 }
