@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 22,
- "versionName": "0.22",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.22.apk",
- "size": 7125318,
- "sha256": "6bb52d96cbc3e9a46dc0c5ea3e0f770ebb4007d438d70bde97703fb299da8d5d",
- "notes": "الإيماءات بقت زي الشيشو: الشمال واليمين بين العناصر، وجديد «دوّر على كلمة»، وخطوات تشغيل بتتقال"
+ "versionCode": 23,
+ "versionName": "0.23",
+ "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-0.23/Baseera-0.23.apk",
+ "size": 26164010,
+ "sha256": "216311df086e8850048d26d976e5fe0077d3e1e4519509ed4c33ff78d4d8a55b",
+ "notes": "محرك صوت جوّه بصيرة: تلات أصوات عربية تنزّلهم وتختار اللي يعجبك، وكلهم شغالين من غير إنترنت. ميرو هو الافتراضي"
 }
