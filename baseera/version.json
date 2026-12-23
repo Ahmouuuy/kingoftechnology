@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 20,
- "versionName": "0.20",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.20.apk",
- "size": 7113030,
- "sha256": "fab83ca8b271dd722175a410a1b8aa6f5a150c5fc1dadd94ea8391818e6d35d3",
- "notes": "لما بتكتب في أي خانة بقيت تسمع كل حرف وكل مسحة، وكلمة السر بتتقال نقط"
+ "versionCode": 21,
+ "versionName": "0.21",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.21.apk",
+ "size": 7117126,
+ "sha256": "2352132c0e94a90efad9b1dd4a1478268564aecf626e736c844a1256b61588cf",
+ "notes": "بصيرة ٠.٢١: تنقّل بين الروابط والأزرار وخانات الكتابة، و«فين أنا»، وستارة الشاشة، واهتزاز خفيف"
 }
