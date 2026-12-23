@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 19,
- "versionName": "0.19",
- "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.19.apk",
+ "versionCode": 20,
+ "versionName": "0.20",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-0.20.apk",
  "size": 7113030,
- "sha256": "0bc73990ce7753e1e12394d1d2ca46bbd69065bcdaaadafb8c5462342309dd99",
- "notes": "الإشعارات اللي بتوصل بقت تتبع نفس الخيار: من غير النص الكامل بتقول مين اللي بعت وبس"
+ "sha256": "fab83ca8b271dd722175a410a1b8aa6f5a150c5fc1dadd94ea8391818e6d35d3",
+ "notes": "لما بتكتب في أي خانة بقيت تسمع كل حرف وكل مسحة، وكلمة السر بتتقال نقط"
 }
