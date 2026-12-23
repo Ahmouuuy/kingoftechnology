@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 110,
+ "versionCode": 111,
  "versionName": "1.0",
- "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.110/Baseera-1.0.apk",
+ "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.111/Baseera-1.0.apk",
  "size": 26164010,
- "sha256": "7276e2bdb04e7e9a14111426ae1fe7fc4fac56936420b5729aecd88b654de72a",
- "notes": "محرك الصوت بقى ظاهر في إعدادات تحويل النص إلى كلام باسم «بصيرة»، وزرار تنزيل الصوت بقى بيتكلم ويقول كل خطوة"
+ "sha256": "aba4944bd095be0ff81c5e4a3dbca6e97d7fdd8cba140538dca288979a19d437",
+ "notes": "الصوت اتصلّح: لو مفيش صوت منزّل أو المحرك فشل، بصيرة بتنطق بمحرك الموبايل على طول"
 }
