@@ -1,9 +1,9 @@
 {
  "app": "baseera",
- "versionCode": 23,
- "versionName": "0.23",
- "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-0.23/Baseera-0.23.apk",
+ "versionCode": 110,
+ "versionName": "1.0",
+ "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.110/Baseera-1.0.apk",
  "size": 26164010,
- "sha256": "216311df086e8850048d26d976e5fe0077d3e1e4519509ed4c33ff78d4d8a55b",
- "notes": "محرك صوت جوّه بصيرة: تلات أصوات عربية تنزّلهم وتختار اللي يعجبك، وكلهم شغالين من غير إنترنت. ميرو هو الافتراضي"
+ "sha256": "7276e2bdb04e7e9a14111426ae1fe7fc4fac56936420b5729aecd88b654de72a",
+ "notes": "محرك الصوت بقى ظاهر في إعدادات تحويل النص إلى كلام باسم «بصيرة»، وزرار تنزيل الصوت بقى بيتكلم ويقول كل خطوة"
 }
