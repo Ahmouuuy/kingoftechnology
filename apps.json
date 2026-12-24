@@ -3,7 +3,8 @@
   "apps": [
     {
       "name": "أنو سمارت شات",
-      "download": "nexusagent/AnooSmartChat-0.8.0.apk"
+      "download": "nexusagent/AnooSmartChat-0.10.1.apk",
+      "version": "0.10.1"
     },
     {
       "name": "المكتبة الإسلامية نور القرآن",
