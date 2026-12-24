@@ -2,7 +2,7 @@
   "app": "nexusagent",
   "versionCode": 24,
   "versionName": "0.16.0",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.16.0.apk",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.16.0/AnooSmartChat-0.16.0.apk",
   "size": 7068435,
   "sha256": "85cf21351da1783d44c2f8c4341569f3ebeb1dd9d41bd9a3cae2f30969ba7582",
   "notes": "مشاركة الشاشة جوه المكالمة اللايف: الوكيل بيشوف شاشتك وإنت بتتكلم معاه، بإشعار مستمر وزرار إيقاف، وبتقف أول ما المكالمة تخلص. وزوّدنا كل الأذونات اللي تطبيق جيمناي بيطلبها."
