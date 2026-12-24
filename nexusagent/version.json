@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 34,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-1.0/AnooSmartChat-1.0.apk",
-  "size": 7101199,
-  "sha256": "e73bd163294b9016ee6836fc671c58a9d8ad6f2ba06aea7a3aa3a6e44a6f29cb",
-  "notes": "أول إصدار عام: التطبيق بيشتغل من غير أي مفتاح — بتعمل حساب وبتدخل على طول، وشكل الإعدادات اتغيّر بالكامل، وفي تلات موديلات أنو سمارت شات تختار منها."
+  "versionCode": 35,
+  "versionName": "1.0.1",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.1.apk",
+  "size": 7101195,
+  "sha256": "d9ca97c97192637f467ed8bb2321e83855986f0eb4bb6e2877e22ab1394a1e39",
+  "notes": "الوكيل بقى يشغّل الأغاني والفيديوهات بنفسه: أداة وسائط واحدة تفحص تليفونك الأول وتقولك الأغنية أو الفيديو موجود عندك ولا لأ، وتشغّل من الجهاز أو تجيبها من النت. صوت أعلى، تحكم في مستوى الصوت، وزرار الإيقاف بقى يظهر على الرسالة اللي بتتقرا بس. شاشة المكالمة اللايف من غير أي اسم موديل أو كلام إنجليزي."
 }
