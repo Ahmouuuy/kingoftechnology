@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 23,
-  "versionName": "0.15.1",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.15.1.apk",
-  "size": 7068171,
-  "sha256": "74c38b3aafe329e6f44329eb18cc870ff462fbb7e1a3d1b8dcdeb1816b691ac2",
-  "notes": "نفس شكل جيمناي الجديد، وزوّدنا طلب إذن الصور في معرض الصور وطلب إذن الموسيقى في المشغل جوه الصفحة نفسها لو الإذن مقفول."
+  "versionCode": 24,
+  "versionName": "0.16.0",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.16.0.apk",
+  "size": 7068435,
+  "sha256": "85cf21351da1783d44c2f8c4341569f3ebeb1dd9d41bd9a3cae2f30969ba7582",
+  "notes": "مشاركة الشاشة جوه المكالمة اللايف: الوكيل بيشوف شاشتك وإنت بتتكلم معاه، بإشعار مستمر وزرار إيقاف، وبتقف أول ما المكالمة تخلص. وزوّدنا كل الأذونات اللي تطبيق جيمناي بيطلبها."
 }
