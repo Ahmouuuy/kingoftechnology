@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 6,
-  "versionName": "0.6.0",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.6.0.apk",
-  "size": 6606299,
-  "sha256": "1402d899a5b759f1d6052f460d1d5423dca587536116de22091f66cfb265b7c7",
-  "notes": "الاسم بقى أنو سمارت شات. واجهة عربي/إنجليزي بمفتاح تبديل جوه التطبيق، شاتات متعددة محفوظة، زرار ودن يقرا أي رد بصوت، وتحديث تلقائي من الموقع."
+  "versionCode": 8,
+  "versionName": "0.7.0",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.7.0.apk",
+  "size": 6920695,
+  "sha256": "8371b50e2dbaf50ea9662a64b5aba0027df43c9b81966b537158216506b5a9a7",
+  "notes": "الاسم بقى أنو سمارت شات. عربي وإنجليزي بمفتاح تبديل، شاتات متعددة، زرار ودن يقرا الرد، اسمك وحاجاتك في سياق الوكيل، جدولة مهام يومية بإشعار، وتحديث تلقائي من الموقع."
 }
