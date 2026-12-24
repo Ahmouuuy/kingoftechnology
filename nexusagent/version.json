@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 33,
-  "versionName": "0.18.1",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.1/AnooSmartChat-0.18.1.apk",
-  "size": 7084819,
-  "sha256": "6a90756714e12ef4e76dca4f53820b3020c0bdfe6cc322c0989a9b6d12442412",
-  "notes": "إصلاح الرد من السيرفر: التطبيق بقى يقرا رد السيرفر صح ولو السيرفر بعته بطريقة مختلفة، ولو حصل خطأ بيقول السبب الحقيقي بدل ما يقول إن مفيش رد. وأسماء الموديلات جوه التطبيق اتحسّنت وبقت أوضح في الهيدر والإعدادات."
+  "versionCode": 34,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-1.0/AnooSmartChat-1.0.apk",
+  "size": 7101199,
+  "sha256": "e73bd163294b9016ee6836fc671c58a9d8ad6f2ba06aea7a3aa3a6e44a6f29cb",
+  "notes": "أول إصدار عام: التطبيق بيشتغل من غير أي مفتاح — بتعمل حساب وبتدخل على طول، وشكل الإعدادات اتغيّر بالكامل، وفي تلات موديلات أنو سمارت شات تختار منها."
 }
