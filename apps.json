@@ -3,16 +3,16 @@
   "apps": [
     {
       "name": "أنو سمارت شات",
-      "download": "nexusagent/AnooSmartChat-0.16.0.apk",
+      "download": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.16.0/AnooSmartChat-0.16.0.apk",
       "version": "0.16.0"
     },
     {
       "name": "المكتبة الإسلامية نور القرآن",
-      "download": "noor-quran.apk"
+      "download": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/noor-quran-2.0.1/noor-quran.apk"
     },
     {
       "name": "شير فلاش",
-      "download": "share-flash.apk"
+      "download": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/share-flash-1.1/share-flash.apk"
     }
   ]
 }

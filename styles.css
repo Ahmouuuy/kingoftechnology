@@ -306,6 +306,7 @@ section { scroll-margin-top: 6rem; }
 .app-card p { margin: 0; color: var(--muted); font-size: .94rem; }
 .app-card .btn { margin-top: .35rem; align-self: flex-start; }
 .app-note { font-size: .82rem; opacity: .8; line-height: 1.7; }
+.app-downloads { font-size: .86rem; color: var(--gold); font-weight: 700; margin-top: .1rem; }
 
 /* الحالة الفاضية */
 .empty-state {

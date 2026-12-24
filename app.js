@@ -48,6 +48,30 @@
     card.setAttribute("data-loaded", "1");
   });
 
+  // عدد التحميلات: نقرا الأرقام من downloads.json ونحطها تحت كل تطبيق
+  function fillDownloads() {
+    var targets = document.querySelectorAll("[data-app]");
+    if (!targets.length || !window.fetch) return;
+    fetch("downloads.json", { cache: "no-store" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data || !data.apps) return;
+        for (var i = 0; i < targets.length; i++) {
+          var app = data.apps[targets[i].getAttribute("data-app")];
+          if (!app || typeof app.total !== "number") continue;
+          targets[i].textContent = "عدد التحميلات: " + app.total.toLocaleString("en-US");
+          targets[i].hidden = false;
+        }
+      })
+      .catch(function () {});
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", fillDownloads);
+  } else {
+    fillDownloads();
+  }
+
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
