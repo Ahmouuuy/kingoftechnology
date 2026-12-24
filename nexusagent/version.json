@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 14,
-  "versionName": "0.11.0",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.11.0.apk",
-  "size": 6969847,
-  "sha256": "80109b3d04f272e2f648e50e8a98ec9862aa8b3fdbec6af00da2d02da1b06370",
-  "notes": "خطوة أذونات في البداية (ملفات، إشعارات، موسيقى، ميكروفون) مع شرح لكل إذن وزر لفتحه، وزرار «الأذونات» دائم في الإعدادات، وإصلاح مهم في أدوات Gemini 3 (thoughtSignature)."
+  "versionCode": 16,
+  "versionName": "0.12.1",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.1.apk",
+  "size": 6986251,
+  "sha256": "8f5bf3c17ff145ff8a490d1c237bc18bd69c1e43ef9eb387ce5ef24e79bab5ff",
+  "notes": "إصلاح وقوف التطبيق عند «ابدأ»: شبكة أمان تكتب أي خطأ في ملف وتعرضه على الشاشة بدل القفل، وحماية للمسار. زائد دراور الشاتات، أيقونة المكالمة جنب الإرسال، ومعالج إضافة أي موقع كأداة."
 }
