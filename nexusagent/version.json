@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 36,
-  "versionName": "1.0.2",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.2.apk",
+  "versionCode": 37,
+  "versionName": "1.0.3",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.3.apk",
   "size": 7101199,
-  "sha256": "2ef272ee7e6a31674ddde53bcfd26f8c402dc064d8da79691f2a2ef04d083a2a",
-  "notes": "التطبيق بيسجّل تنصيب مستقل أول مرة وبيستخدم توكنه هو، فبقى لكل مستخدم حده اليومي لوحده. والوكيل بقى يبحث في النت بنفسه لما السؤال محتاج معلومة حديثة، ويرجّع المصدر."
+  "sha256": "cf8e5363f37c18cf82c7df14392be019b0d011600616f03fff0321620b79b822",
+  "notes": "الموديل بيتدرّب على الأسئلة والرسايل عشان يتعلم، من غير أي بيانات شخصية، وإعداد في آخر صفحة الإعدادات «إلغاء تدريب الموديل من الشخص» بيوقف التسجيل من أول رسالة بعديه. وكمان كل مستخدم بقى له حده اليومي لوحده، والوكيل بيبحث في النت بنفسه."
 }
