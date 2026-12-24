@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 18,
-  "versionName": "0.12.3",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.3.apk",
-  "size": 6986255,
-  "sha256": "5f325da371751a2e056eacab41ccf880e7123b51cb75a46aa419dbda0f62a471",
-  "notes": "إصلاح كراش «ابدأ»، شبكة أمان بتعرض أي خطأ على الشاشة، وفحص تحديث بيتخطى كاش GitHub Pages. زائد دراور الشاتات، أيقونة المكالمة، ومعالج إضافة أي موقع كأداة."
+  "versionCode": 20,
+  "versionName": "0.13.1",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.13.1.apk",
+  "size": 7002631,
+  "sha256": "f530e9c3dca4d94de6c22516fbcc1d52a738492b1dd7713683256d342d22beb4",
+  "notes": "صفحة إعدادات موحّدة (صورة الحساب و«أنا»، الاسم والسن، اللغة، المفتاح، الموديل، الأذونات، سجل الأخطاء)، وأيقونة ترس في الأعلى وتحت خانة الكلام. والتطبيق بقى يفتح على شاشته العادية من غير شاشة أخطاء."
 }
