@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 17,
-  "versionName": "0.12.2",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.2.apk",
-  "size": 6986251,
-  "sha256": "caa05923cb3d350c8a3a5b604417a8f45a8cc801479b3f1607bb5ee4de976fb7",
-  "notes": "إصلاح سبب وقوف التطبيق عند «ابدأ»: تمرير متداخل في شاشة الحساب كان بيرمي استثناء وقت الرسم. زائد شبكة أمان بتعرض أي خطأ على الشاشة بدل القفل."
+  "versionCode": 18,
+  "versionName": "0.12.3",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.3.apk",
+  "size": 6986255,
+  "sha256": "5f325da371751a2e056eacab41ccf880e7123b51cb75a46aa419dbda0f62a471",
+  "notes": "إصلاح كراش «ابدأ»، شبكة أمان بتعرض أي خطأ على الشاشة، وفحص تحديث بيتخطى كاش GitHub Pages. زائد دراور الشاتات، أيقونة المكالمة، ومعالج إضافة أي موقع كأداة."
 }
