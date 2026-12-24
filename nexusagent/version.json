@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 38,
-  "versionName": "1.0.4",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.4.apk",
-  "size": 7101199,
-  "sha256": "ef1d59968524cf4ac7616afd98875285c4e4073fa46a3688fe2cf44a7bdd6d75",
-  "notes": "إشعار تدريب الموديل وخيار «إلغاء تدريب الموديل من الشخص» اتنقلوا لآخر شاشة الأدوات، والشات بقى نضيف من غير أي كلام عن التدريب. وكمان: كل مستخدم له حده اليومي لوحده، والوكيل بيبحث في النت بنفسه."
+  "versionCode": 39,
+  "versionName": "1.0.5",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.5.apk",
+  "size": 7117583,
+  "sha256": "3d728b9f6e1118995e688bf94a344d21b9fc5ebf92b5814b700316d4863996ad",
+  "notes": "الوكيل بقى يعرض صور فعلية في الشات: صورة من تليفونك بالاسم أو صورة من النت بالرابط، بحجم كبير وتتفتح على الشاشة كلها. وإشعار التدريب وخيار إلغائه في آخر شاشة الأدوات."
 }
