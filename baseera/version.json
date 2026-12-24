@@ -1,9 +1,9 @@
 {
-  "app": "baseera",
-  "versionCode": 112,
-  "versionName": "1.0.1",
-  "apk": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/baseera-1.0.112/Baseera-1.0.1.apk",
-  "size": 26164010,
-  "sha256": "3eb6e142e8ef1e2d2fa6bd08d84946eeabb2a3c857c2451e9dea01659635dcca",
-  "notes": "علامات الترقيم بقت بتتقال: نقطة وفاصلة وعلامة استفهام، والقوس والشرطة والنسبة"
+ "app": "baseera",
+ "versionCode": 113,
+ "versionName": "1.0.2",
+ "apk": "https://ahmouuuy.github.io/kingoftechnology/baseera/Baseera-1.0.2.apk",
+ "size": 26172202,
+ "sha256": "97715b6a59c15865f73a6f4207e480a0ab04978edee65cc5ac6416b71c144dd9",
+ "notes": "قايمة إجراءات العنصر، وقايمة الروابط والأرقام اللي على الشاشة، وقاموس كلمات بتكتب فيه اللي يتقال بدال أي كلمة"
 }
