@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 8,
-  "versionName": "0.7.0",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.7.0.apk",
+  "versionCode": 9,
+  "versionName": "0.8.0",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.8.0.apk",
   "size": 6920695,
-  "sha256": "8371b50e2dbaf50ea9662a64b5aba0027df43c9b81966b537158216506b5a9a7",
-  "notes": "الاسم بقى أنو سمارت شات. عربي وإنجليزي بمفتاح تبديل، شاتات متعددة، زرار ودن يقرا الرد، اسمك وحاجاتك في سياق الوكيل، جدولة مهام يومية بإشعار، وتحديث تلقائي من الموقع."
+  "sha256": "b22df18c0f3e56a9d27d098202c61fe4b3e5fe73a4a138f5bccdc0210281b055",
+  "notes": "مكالمة صوتية مباشرة مع الوكيل من زرار 📞 في الشات: يسمعك ويرد بصوته، مع كتم وقفل. زائد كل اللي في 0.7.0: الاسم الجديد، عربي وإنجليزي، شاتات متعددة، زرار الودن، اسمك وحاجاتك، والجدولة."
 }
