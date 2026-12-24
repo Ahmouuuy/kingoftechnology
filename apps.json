@@ -1,0 +1,18 @@
+{
+  "note": "قائمة البرامج. كل برنامج عنصر: name, description, version, download.",
+  "apps": [
+    {
+      "name": "أنو سمارت شات",
+      "download": "nexusagent/AnooSmartChat-0.16.0.apk",
+      "version": "0.16.0"
+    },
+    {
+      "name": "المكتبة الإسلامية نور القرآن",
+      "download": "noor-quran.apk"
+    },
+    {
+      "name": "شير فلاش",
+      "download": "share-flash.apk"
+    }
+  ]
+}
