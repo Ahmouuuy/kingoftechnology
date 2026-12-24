@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:33:41Z",
+  "updated": "2026-12-24T13:37:04Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmouuuy/kingoftechnology/releases",
   "apps": {
@@ -44,6 +44,10 @@
         {
           "tag": "baseera-1.0.110",
           "downloads": 3
+        },
+        {
+          "tag": "baseera-0.23",
+          "downloads": 0
         },
         {
           "tag": "baseera-0.23",
