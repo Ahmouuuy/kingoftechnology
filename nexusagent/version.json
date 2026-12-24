@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 9,
-  "versionName": "0.8.0",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.8.0.apk",
-  "size": 6920695,
-  "sha256": "b22df18c0f3e56a9d27d098202c61fe4b3e5fe73a4a138f5bccdc0210281b055",
-  "notes": "مكالمة صوتية مباشرة مع الوكيل من زرار 📞 في الشات: يسمعك ويرد بصوته، مع كتم وقفل. زائد كل اللي في 0.7.0: الاسم الجديد، عربي وإنجليزي، شاتات متعددة، زرار الودن، اسمك وحاجاتك، والجدولة."
+  "versionCode": 13,
+  "versionName": "0.10.1",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.10.1.apk",
+  "size": 6953459,
+  "sha256": "3e278623be6ea6e0080eff1ff8960a3917b56c50940dd47c3aa66dea4f4d7dbf",
+  "notes": "«حط المفتاح»: حقل واحد لأي مزود، والتطبيق يتعرف على المزود من شكل المفتاح ويجيب موديلاته ويشتغل على طول. Gemini وClaude وOpenAI وOpenRouter وGroq. زائد شاشة بداية وحساب، وزرار الاستماع، وإصلاح المكالمة."
 }
