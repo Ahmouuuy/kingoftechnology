@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 35,
-  "versionName": "1.0.1",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.1.apk",
-  "size": 7101195,
-  "sha256": "d9ca97c97192637f467ed8bb2321e83855986f0eb4bb6e2877e22ab1394a1e39",
-  "notes": "الوكيل بقى يشغّل الأغاني والفيديوهات بنفسه: أداة وسائط واحدة تفحص تليفونك الأول وتقولك الأغنية أو الفيديو موجود عندك ولا لأ، وتشغّل من الجهاز أو تجيبها من النت. صوت أعلى، تحكم في مستوى الصوت، وزرار الإيقاف بقى يظهر على الرسالة اللي بتتقرا بس. شاشة المكالمة اللايف من غير أي اسم موديل أو كلام إنجليزي."
+  "versionCode": 36,
+  "versionName": "1.0.2",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.2.apk",
+  "size": 7101199,
+  "sha256": "2ef272ee7e6a31674ddde53bcfd26f8c402dc064d8da79691f2a2ef04d083a2a",
+  "notes": "التطبيق بيسجّل تنصيب مستقل أول مرة وبيستخدم توكنه هو، فبقى لكل مستخدم حده اليومي لوحده. والوكيل بقى يبحث في النت بنفسه لما السؤال محتاج معلومة حديثة، ويرجّع المصدر."
 }
