@@ -2,6 +2,10 @@
   "note": "قائمة البرامج. كل برنامج عنصر: name, description, version, download.",
   "apps": [
     {
+      "name": "أنو سمارت شات",
+      "download": "nexusagent/AnooSmartChat-0.6.0.apk"
+    },
+    {
       "name": "المكتبة الإسلامية نور القرآن",
       "download": "noor-quran.apk"
     },
