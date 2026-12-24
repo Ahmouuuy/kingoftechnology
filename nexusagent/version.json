@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 32,
-  "versionName": "0.18.0",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.0/AnooSmartChat-0.18.0.apk",
+  "versionCode": 33,
+  "versionName": "0.18.1",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-0.18.1/AnooSmartChat-0.18.1.apk",
   "size": 7084819,
-  "sha256": "74a1608a8a9d0cd077d969e6f211c6624a7736e602c76b82e5cc8c284ec8d2d0",
-  "notes": "من غير مفتاح خالص: التطبيق بيعمل حساب وبيشتغل على طول. شيلنا خيار المفتاح والمزوّد نهائيًا، وأسماء الموديلات بقت أنو سمارت شات. هيدر جديد (صورة شمال، موديل في النص، ثلاث نقط يمين)، قائمة ضغط مطول على الشات (مسح/مشاركة/تثبيت)، الأذونات بتتطلب مرة واحدة عند أول تشغيل، وبانر تحديث."
+  "sha256": "6a90756714e12ef4e76dca4f53820b3020c0bdfe6cc322c0989a9b6d12442412",
+  "notes": "إصلاح الرد من السيرفر: التطبيق بقى يقرا رد السيرفر صح ولو السيرفر بعته بطريقة مختلفة، ولو حصل خطأ بيقول السبب الحقيقي بدل ما يقول إن مفيش رد. وأسماء الموديلات جوه التطبيق اتحسّنت وبقت أوضح في الهيدر والإعدادات."
 }
