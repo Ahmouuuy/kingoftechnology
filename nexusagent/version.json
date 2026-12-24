@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 20,
-  "versionName": "0.13.1",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.13.1.apk",
-  "size": 7002631,
-  "sha256": "f530e9c3dca4d94de6c22516fbcc1d52a738492b1dd7713683256d342d22beb4",
-  "notes": "صفحة إعدادات موحّدة (صورة الحساب و«أنا»، الاسم والسن، اللغة، المفتاح، الموديل، الأذونات، سجل الأخطاء)، وأيقونة ترس في الأعلى وتحت خانة الكلام. والتطبيق بقى يفتح على شاشته العادية من غير شاشة أخطاء."
+  "versionCode": 21,
+  "versionName": "0.14.0",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.14.0.apk",
+  "size": 7019019,
+  "sha256": "956f707ec9a6bfca49152d4583739a226d9b3d54b79d08a19a9b8333d39044da",
+  "notes": "المكالمة اللايف بقت حقيقية: ميكروفون 16kHz بيتبعت على WebSocket، وصوت النموذج 24kHz بيرجع ويتشغل، وشاشة مكالمة جديدة بموجة وكتم وإنهاء وسجل تشخيص. واختيار موديل المكالمة بقى من الموديلات اللي بتدعم bidiGenerateContent فعلاً على مفتاحك."
 }
