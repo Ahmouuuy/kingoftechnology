@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 16,
-  "versionName": "0.12.1",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.1.apk",
+  "versionCode": 17,
+  "versionName": "0.12.2",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-0.12.2.apk",
   "size": 6986251,
-  "sha256": "8f5bf3c17ff145ff8a490d1c237bc18bd69c1e43ef9eb387ce5ef24e79bab5ff",
-  "notes": "إصلاح وقوف التطبيق عند «ابدأ»: شبكة أمان تكتب أي خطأ في ملف وتعرضه على الشاشة بدل القفل، وحماية للمسار. زائد دراور الشاتات، أيقونة المكالمة جنب الإرسال، ومعالج إضافة أي موقع كأداة."
+  "sha256": "caa05923cb3d350c8a3a5b604417a8f45a8cc801479b3f1607bb5ee4de976fb7",
+  "notes": "إصلاح سبب وقوف التطبيق عند «ابدأ»: تمرير متداخل في شاشة الحساب كان بيرمي استثناء وقت الرسم. زائد شبكة أمان بتعرض أي خطأ على الشاشة بدل القفل."
 }
