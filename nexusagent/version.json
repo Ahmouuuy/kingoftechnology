@@ -1,9 +1,9 @@
 {
   "app": "nexusagent",
-  "versionCode": 40,
-  "versionName": "1.0.6",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.6.apk",
-  "size": 7117583,
-  "sha256": "40f3de7bebffa2400aac2dff915dd331429bc0b1c575ca14a9abf4b6694fffbc",
-  "notes": "شاشة اللوجو بترجع تظهر ثانية واحدة بعد كل تحديث وبعدها الشات على طول، وعرض الصور الجديد، وإشعار التدريب وخيار إلغائه في آخر شاشة الأدوات."
+  "versionCode": 46,
+  "versionName": "1.0.12",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.12.apk",
+  "size": 8618551,
+  "sha256": "755f45a354900e525c5714357ef22eb5c2e0af7fb8164987c73d0573eec4f5c3",
+  "notes": "كاميرا لايف: تدوس على الكاميرا تشوف اللي قدامك وتسأله عنه. مركز التحكم في التليفون: نقطة عائمة بألوان ودرج أوامر وكارت تأكيد قبل أي خطوة، وشاشة التفعيل في الإعدادات. حساب أنو على السيرفر والذاكرة بتتزامن على الحساب. شاشة اللوجو بعد كل تحديث."
 }
