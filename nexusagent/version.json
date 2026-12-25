@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 65,
-  "versionName": "2.1",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.1/AnooSmartChat-2.1.apk",
-  "size": 8782439,
-  "sha256": "c03ecb701c8a64715f7cb3828603b92236e896ea6d1a919755644253b7fd7a87",
+  "versionCode": 66,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.2/AnooSmartChat-2.2.apk",
+  "size": 8798823,
+  "sha256": "d10ed99bf7d86480c375c405d022222efb18d791c32c3925f5359c8e1f0675eb",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. التحكم في التليفون بقى جلسة: أول ما تبدأ مشاركة الشاشة بيطلب إذنك مرة واحدة، وبعد موافقتك يقدر يدوس ويكتب ويسحب، وتقدر توقفه في أي وقت من الإعدادات. ولو خدمة التحكم مش متفعّلة بيقولك السبب بوضوح."
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. تشخيص التحكم بقى حقيقي بالأرقام: الخدمة متفعّلة عند النظام؟ مربوطة بالتطبيق؟ الشاشة مقروءة؟ الشاشة مقفولة؟ ودوسة تجريبية بتقول نفّذت ولا لأ — كله من الإعدادات."
 }
