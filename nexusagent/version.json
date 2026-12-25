@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 68,
-  "versionName": "2.4",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.4/AnooSmartChat-2.4.apk",
+  "versionCode": 69,
+  "versionName": "2.5",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.5/AnooSmartChat-2.5.apk",
   "size": 8799055,
-  "sha256": "56a586341c9a28e4377217be135849417655c1308aa8dac14b650d4a19b0ee11",
+  "sha256": "c2b8bd60ccf0f484812fb884dd538590f177a591df64008e05252809455cbb58",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. أنو بقى مساعد افتراضي: بيظهر في إعدادات أندرويد → التطبيقات → التطبيقات الافتراضية → المساعد، وبيطلب الصلاحية من الإعدادات. لما تدوس زرار المساعد بيفتح النافذة العائمة بالمكالمة اللايف."
+  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. إصلاح صوت المكالمة في النافذة العائمة: تشغيل الصوت بقى بيجرب الوضع السريع ويرجع لوضع عادي لو الجهاز رفضه، ولو الصوت مش شغال بيقولها بصراحة بدل ما يفضل ساكت."
 }
