@@ -1,46 +1,90 @@
 {
-  "updated": "2026-12-25T06:24:04Z",
+  "updated": "2026-12-25T16:33:49Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmouuuy/kingoftechnology/releases",
   "apps": {
     "nexusagent": {
-      "total": 12,
+      "total": 46,
       "versions": [
         {
           "tag": "nexusagent-1.0.6",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "tag": "nexusagent-1.0.5",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "nexusagent-1.0.4",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "nexusagent-1.0.3",
-          "downloads": 0
+          "downloads": 1
+        },
+        {
+          "tag": "nexusagent-1.0.27",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-1.0.26",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.25",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-1.0.23",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.22",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.21",
+          "downloads": 2
         },
         {
           "tag": "nexusagent-1.0.2",
-          "downloads": 0
+          "downloads": 1
+        },
+        {
+          "tag": "nexusagent-1.0.19",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.18",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.17",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.15",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-1.0.13",
+          "downloads": 3
         },
         {
           "tag": "nexusagent-1.0.1",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "tag": "nexusagent-1.0",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "tag": "nexusagent-0.18.1",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "nexusagent-0.18.0",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "tag": "nexusagent-0.16.0",
@@ -49,11 +93,11 @@
       ]
     },
     "noor-quran": {
-      "total": 3,
+      "total": 4,
       "versions": [
         {
           "tag": "noor-quran-2.0.1",
-          "downloads": 3
+          "downloads": 4
         }
       ]
     },
