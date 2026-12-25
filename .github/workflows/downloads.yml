@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: بناء downloads.json
         env:
@@ -31,5 +34,5 @@ jobs:
             echo "مفيش تغيير في الأرقام"
           else
             git commit -m "تحديث عدد التحميلات"
-            git push
+            git push origin HEAD:main
           fi
