@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 47,
-  "versionName": "1.0.13",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.13.apk",
+  "versionCode": 49,
+  "versionName": "1.0.15",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.15.apk",
   "size": 8618547,
-  "sha256": "af8e4b24c8df808b60de68ac12ab57fcab10d779a88262d7193718eb548672d7",
+  "sha256": "a2f5829b4ac885528aea340cee2d3146da216c94a0ee0139f92a486985f38c07",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. كاميرا لايف، ومركز التحكم في التليفون، وحساب أنو على السيرفر والذاكرة بتتزامن على الحساب."
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. شاشة تشغيل النقطة العائمة بشرح عربي لكل صلاحية، وأزرار الكاميرا اترفعت فوق، والواجهة بقت تتحول إنجليزي كاملة بما فيها الاسم."
 }
