@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 71,
-  "versionName": "2.7",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.7/AnooSmartChat-2.7.apk",
-  "size": 8799155,
-  "sha256": "54c765ba98b3581295fff33c13dedde449b20a755a66de32558d0bdfe8ba4753",
+  "versionCode": 72,
+  "versionName": "2.8",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.8/AnooSmartChat-2.8.apk",
+  "size": 8799175,
+  "sha256": "03e529613f90f297f0e0164ed090413b7b7e851d53ed6777012098c3a629dc30",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. كلمة التنبيه «أنو اشتغل» بقت جوه التطبيق: تسجل صوتك ٣ مرات، وبيتعلم على تليفونك بس، وبيتوقف لوحده لما الشاشة تقفل أو البطارية تقل. مقفولة افتراضيًا."
+  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. أوامر جوه المكالمة: «أنو شارك الشاشة» بيشارك ويرسل الصورة للمحادثة، «أنو تحكم في التليفون» بيطلب إذن التحكم، و«أنو اقفل» بيقفل النافذة. وكلمة التنبيه «أنو اشتغل» من 2.7."
 }
