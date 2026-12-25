@@ -1,9 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 46,
-  "versionName": "1.0.12",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.12.apk",
-  "size": 8618551,
-  "sha256": "755f45a354900e525c5714357ef22eb5c2e0af7fb8164987c73d0573eec4f5c3",
-  "notes": "كاميرا لايف: تدوس على الكاميرا تشوف اللي قدامك وتسأله عنه. مركز التحكم في التليفون: نقطة عائمة بألوان ودرج أوامر وكارت تأكيد قبل أي خطوة، وشاشة التفعيل في الإعدادات. حساب أنو على السيرفر والذاكرة بتتزامن على الحساب. شاشة اللوجو بعد كل تحديث."
+  "versionCode": 47,
+  "versionName": "1.0.13",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.13.apk",
+  "size": 8618547,
+  "sha256": "af8e4b24c8df808b60de68ac12ab57fcab10d779a88262d7193718eb548672d7",
+  "beta": true,
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. كاميرا لايف، ومركز التحكم في التليفون، وحساب أنو على السيرفر والذاكرة بتتزامن على الحساب."
 }
