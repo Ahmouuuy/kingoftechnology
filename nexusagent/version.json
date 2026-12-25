@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 66,
-  "versionName": "2.2",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.2/AnooSmartChat-2.2.apk",
-  "size": 8798823,
-  "sha256": "d10ed99bf7d86480c375c405d022222efb18d791c32c3925f5359c8e1f0675eb",
+  "versionCode": 67,
+  "versionName": "2.3",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.3/AnooSmartChat-2.3.apk",
+  "size": 8798863,
+  "sha256": "09148f6bfb6497e23c7588cbfc2d940486b337350f53ae030845f14b759326f4",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. تشخيص التحكم بقى حقيقي بالأرقام: الخدمة متفعّلة عند النظام؟ مربوطة بالتطبيق؟ الشاشة مقروءة؟ الشاشة مقفولة؟ ودوسة تجريبية بتقول نفّذت ولا لأ — كله من الإعدادات."
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. نافذة أنو العائمة: كارت صغير فوق أي تطبيق فيه مكالمة لايف حقيقية — تفتح بـ«أنو اشتغل» وتتقفل بـ«أنو اقفل»، وفيها كتم المايك وإغلاق."
 }
