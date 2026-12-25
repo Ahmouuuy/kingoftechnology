@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 70,
-  "versionName": "2.6",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.6/AnooSmartChat-2.6.apk",
-  "size": 8799091,
-  "sha256": "f522df6306840ecc33ca3f98150df1e85a163a1b45b8be14183d055647a5ef09",
+  "versionCode": 71,
+  "versionName": "2.7",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.7/AnooSmartChat-2.7.apk",
+  "size": 8799155,
+  "sha256": "54c765ba98b3581295fff33c13dedde449b20a755a66de32558d0bdfe8ba4753",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. الشخبطة على الشاشة: طبقة رسم فوق أي تطبيق، ترسم على اللي عايزه، ودوس «ابعت» فالصورة تروح للمحادثة اللايف ويرد عليها. ومعاها إصلاح صوت المكالمة من 2.5."
+  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. كلمة التنبيه «أنو اشتغل» بقت جوه التطبيق: تسجل صوتك ٣ مرات، وبيتعلم على تليفونك بس، وبيتوقف لوحده لما الشاشة تقفل أو البطارية تقل. مقفولة افتراضيًا."
 }
