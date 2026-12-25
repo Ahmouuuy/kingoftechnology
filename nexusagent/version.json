@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 72,
-  "versionName": "2.8",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.8/AnooSmartChat-2.8.apk",
+  "versionCode": 73,
+  "versionName": "2.9",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.9/AnooSmartChat-2.9.apk",
   "size": 8799175,
-  "sha256": "03e529613f90f297f0e0164ed090413b7b7e851d53ed6777012098c3a629dc30",
+  "sha256": "e570c24c01aa3d64cc74d36e5db4912c7c899284b99343b6cc22e16c91f5f292",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. أوامر جوه المكالمة: «أنو شارك الشاشة» بيشارك ويرسل الصورة للمحادثة، «أنو تحكم في التليفون» بيطلب إذن التحكم، و«أنو اقفل» بيقفل النافذة. وكلمة التنبيه «أنو اشتغل» من 2.7."
+  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. إصلاح الموافقات: النقطة وكارت «أيوه / لأ» بقوا شغالين من النافذة العائمة كمان، وطلب التحكم أو أي خطوة خطيرة بيوصلك كارت موافقة حقيقي بدل ما يترفض بصمت."
 }
