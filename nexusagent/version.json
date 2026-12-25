@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 49,
-  "versionName": "1.0.15",
-  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.15.apk",
+  "versionCode": 51,
+  "versionName": "1.0.17",
+  "apkUrl": "https://ahmouuuy.github.io/kingoftechnology/nexusagent/AnooSmartChat-1.0.17.apk",
   "size": 8618547,
-  "sha256": "a2f5829b4ac885528aea340cee2d3146da216c94a0ee0139f92a486985f38c07",
+  "sha256": "da7d8cbebefab28fd1ce9054a68cccc7fd41a52ab4f23bd3b2284e75b4ee599b",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. شاشة تشغيل النقطة العائمة بشرح عربي لكل صلاحية، وأزرار الكاميرا اترفعت فوق، والواجهة بقت تتحول إنجليزي كاملة بما فيها الاسم."
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. صوت المكالمة بقى راجل (صوت Charon من الموديل نفسه)، وإنهاء المشاركة بيقفل الجلسة ويشيل النقطة، وزرار الإلغاء في الدرج بيقفل المكالمة، والتطبيقات بتفتح قدامك."
 }
