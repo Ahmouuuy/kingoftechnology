@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 69,
-  "versionName": "2.5",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.5/AnooSmartChat-2.5.apk",
-  "size": 8799055,
-  "sha256": "c2b8bd60ccf0f484812fb884dd538590f177a591df64008e05252809455cbb58",
+  "versionCode": 70,
+  "versionName": "2.6",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.6/AnooSmartChat-2.6.apk",
+  "size": 8799091,
+  "sha256": "f522df6306840ecc33ca3f98150df1e85a163a1b45b8be14183d055647a5ef09",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. إصلاح صوت المكالمة في النافذة العائمة: تشغيل الصوت بقى بيجرب الوضع السريع ويرجع لوضع عادي لو الجهاز رفضه، ولو الصوت مش شغال بيقولها بصراحة بدل ما يفضل ساكت."
+  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. الشخبطة على الشاشة: طبقة رسم فوق أي تطبيق، ترسم على اللي عايزه، ودوس «ابعت» فالصورة تروح للمحادثة اللايف ويرد عليها. ومعاها إصلاح صوت المكالمة من 2.5."
 }
