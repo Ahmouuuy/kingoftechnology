@@ -1,41 +1,77 @@
 {
-  "updated": "2026-12-24T13:37:04Z",
+  "updated": "2026-12-25T06:24:04Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmouuuy/kingoftechnology/releases",
   "apps": {
     "nexusagent": {
-      "total": 0,
+      "total": 12,
       "versions": [
         {
-          "tag": "nexusagent-0.16.0",
+          "tag": "nexusagent-1.0.6",
+          "downloads": 1
+        },
+        {
+          "tag": "nexusagent-1.0.5",
           "downloads": 0
+        },
+        {
+          "tag": "nexusagent-1.0.4",
+          "downloads": 0
+        },
+        {
+          "tag": "nexusagent-1.0.3",
+          "downloads": 0
+        },
+        {
+          "tag": "nexusagent-1.0.2",
+          "downloads": 0
+        },
+        {
+          "tag": "nexusagent-1.0.1",
+          "downloads": 0
+        },
+        {
+          "tag": "nexusagent-1.0",
+          "downloads": 4
+        },
+        {
+          "tag": "nexusagent-0.18.1",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-0.18.0",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-0.16.0",
+          "downloads": 3
         }
       ]
     },
     "noor-quran": {
-      "total": 0,
+      "total": 3,
       "versions": [
         {
           "tag": "noor-quran-2.0.1",
-          "downloads": 0
+          "downloads": 3
         }
       ]
     },
     "share-flash": {
-      "total": 0,
+      "total": 3,
       "versions": [
         {
           "tag": "share-flash-1.1",
-          "downloads": 0
+          "downloads": 3
         }
       ]
     },
     "baseera": {
-      "total": 10,
+      "total": 13,
       "versions": [
         {
           "tag": "baseera-1.0.112",
-          "downloads": 0
+          "downloads": 3
         },
         {
           "tag": "baseera-1.0.111",
