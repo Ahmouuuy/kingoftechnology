@@ -1,10 +1,10 @@
 {
   "app": "nexusagent",
-  "versionCode": 73,
-  "versionName": "2.9",
-  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-2.9/AnooSmartChat-2.9.apk",
-  "size": 8799175,
-  "sha256": "e570c24c01aa3d64cc74d36e5db4912c7c899284b99343b6cc22e16c91f5f292",
+  "versionCode": 74,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/Ahmouuuy/kingoftechnology/releases/download/nexusagent-3.0/AnooSmartChat-3.0.apk",
+  "size": 8815559,
+  "sha256": "b41df0b2b52ec4085565c8efa119c7fb44d30be61e34f8cfd75dd515ab6baa03",
   "beta": true,
-  "notes": "دي نسخة بيتا بنجربّها، والنسخة الرسمية لسه ما نزلتش. إصلاح الموافقات: النقطة وكارت «أيوه / لأ» بقوا شغالين من النافذة العائمة كمان، وطلب التحكم أو أي خطوة خطيرة بيوصلك كارت موافقة حقيقي بدل ما يترفض بصمت."
+  "notes": "دي نسخة بيتا بنجرّبها، والنسخة الرسمية لسه ما نزلتش. التطبيق بقى بيكلم بوابة أنو على السيرفر: مفيش أي مفتاح على التليفون، والمكالمة المباشرة بقت على موديل أسرع من غير سقف يومي. لو حد الاستخدام اليومي خلص، السبب بيظهر بالعربي. واسم المساعد «أنو» وبس."
 }
