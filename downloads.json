@@ -1,11 +1,51 @@
 {
-  "updated": "2026-12-25T16:33:49Z",
+  "updated": "2026-12-26T06:11:41Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmouuuy/kingoftechnology/releases",
   "apps": {
     "nexusagent": {
-      "total": 46,
+      "total": 77,
       "versions": [
+        {
+          "tag": "nexusagent-2.9",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.8",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-2.7",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-2.6",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.5",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.4",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.3",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.2",
+          "downloads": 2
+        },
+        {
+          "tag": "nexusagent-2.1",
+          "downloads": 3
+        },
+        {
+          "tag": "nexusagent-2.0",
+          "downloads": 3
+        },
         {
           "tag": "nexusagent-1.0.6",
           "downloads": 2
@@ -23,8 +63,12 @@
           "downloads": 1
         },
         {
-          "tag": "nexusagent-1.0.27",
+          "tag": "nexusagent-1.0.28",
           "downloads": 3
+        },
+        {
+          "tag": "nexusagent-1.0.27",
+          "downloads": 4
         },
         {
           "tag": "nexusagent-1.0.26",
