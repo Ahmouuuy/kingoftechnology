@@ -1,11 +1,15 @@
 {
-  "updated": "2026-12-26T06:11:41Z",
+  "updated": "2026-12-26T18:43:34Z",
   "note": "عدد مرات تحميل الـAPK من صفحات الـreleases على جيتهاب. مش عدد أشخاص، ومش بيشمل لينكات درايف.",
   "source": "https://github.com/Ahmouuuy/kingoftechnology/releases",
   "apps": {
     "nexusagent": {
       "total": 77,
       "versions": [
+        {
+          "tag": "nexusagent-3.0",
+          "downloads": 0
+        },
         {
           "tag": "nexusagent-2.9",
           "downloads": 3
